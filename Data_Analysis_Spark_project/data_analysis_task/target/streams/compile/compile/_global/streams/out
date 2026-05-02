@@ -1,0 +1,11 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\data_analysis_task\src\main\scala\Main.scala:40:21: type mismatch;[0m
+[0m[[0m[31merror[0m] [0m[0m found   : org.apache.spark.sql.catalyst.analysis.UnresolvedAttribute[0m
+[0m[[0m[31merror[0m] [0m[0m required: org.apache.spark.sql.Column[0m
+[0m[[0m[31merror[0m] [0m[0m      .filter(month($"transaction_date") >= 1 && month($"transaction_date" ) <= 3 )  // Filter for January - March[0m
+[0m[[0m[31merror[0m] [0m[0m                    ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\data_analysis_task\src\main\scala\Main.scala:40:56: type mismatch;[0m
+[0m[[0m[31merror[0m] [0m[0m found   : org.apache.spark.sql.catalyst.analysis.UnresolvedAttribute[0m
+[0m[[0m[31merror[0m] [0m[0m required: org.apache.spark.sql.Column[0m
+[0m[[0m[31merror[0m] [0m[0m      .filter(month($"transaction_date") >= 1 && month($"transaction_date" ) <= 3 )  // Filter for January - March[0m
+[0m[[0m[31merror[0m] [0m[0m                                                       ^[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

@@ -1,0 +1,10 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\spark-hive-project\src\main\scala\Main.scala:26:20: value rea is not a member of org.apache.spark.sql.SparkSession[0m
+[0m[[0m[31merror[0m] [0m[0m    val df = spark.rea[0m
+[0m[[0m[31merror[0m] [0m[0m                   ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\spark-hive-project\src\main\scala\Main.scala:27:5: not found: value d[0m
+[0m[[0m[31merror[0m] [0m[0m    d[0m
+[0m[[0m[31merror[0m] [0m[0m    ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\spark-hive-project\src\main\scala\Main.scala:28:25: not found: value value[0m
+[0m[[0m[31merror[0m] [0m[0m      .option("header", value = true)[0m
+[0m[[0m[31merror[0m] [0m[0m                        ^[0m
+[0m[[0m[31merror[0m] [0m[0mthree errors found[0m

@@ -1,0 +1,8 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\Data Ingestion and Transformation\src\main\scala\Main.scala:16:72: type mismatch;[0m
+[0m[[0m[31merror[0m] [0m[0m found   : org.apache.spark.rdd.RDD[Nothing][0m
+[0m[[0m[31merror[0m] [0m[0m required: org.apache.spark.rdd.RDD[A][0m
+[0m[[0m[31merror[0m] [0m[0mNote: Nothing <: A, but class RDD is invariant in type T.[0m
+[0m[[0m[31merror[0m] [0m[0mYou may wish to define T as +T instead. (SLS 4.5)[0m
+[0m[[0m[31merror[0m] [0m[0m    var ordrs_df: DataFrame = spark.createDataFrame(spark.sparkContext.emptyRDD)[0m
+[0m[[0m[31merror[0m] [0m[0m                                                                       ^[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

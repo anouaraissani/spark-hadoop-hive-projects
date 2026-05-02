@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\data_analytics_project\src\main\scala\Main.scala:109:54: illegal start of simple expression[0m
+[0m[[0m[31merror[0m] [0m[0m          .agg(count("member_casual").alias("count"),)[0m
+[0m[[0m[31merror[0m] [0m[0m                                                     ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Users\Lyon\IdeaProjects\data_analytics_project\src\main\scala\Main.scala:222:3: ')' expected but '}' found.[0m
+[0m[[0m[31merror[0m] [0m[0m  }[0m
+[0m[[0m[31merror[0m] [0m[0m  ^[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m
